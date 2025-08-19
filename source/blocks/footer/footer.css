@@ -1,0 +1,21 @@
+.footer {
+  width: 318px;
+  font-size: 18px;
+  font-weight: 400;
+  opacity: 70%;
+  margin-top: 66px;
+  margin-bottom: 60px;
+}
+
+@media (max-width: 900px) {
+  .footer {
+    width: 282px;
+    font-size: 14px;
+    font-weight: 400;
+    opacity: 70%;
+    margin-top: 48px;
+    margin-bottom: 36px;
+    margin-left: 19px;
+    margin-right: 19px;
+  }
+}

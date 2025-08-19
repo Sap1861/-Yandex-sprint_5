@@ -1,0 +1,37 @@
+@import url(../blocks/header/header.css);
+@import url(../blocks/profile/profile.css);
+@import url(../blocks/elements/elements.css);
+@import url(../blocks/footer/footer.css);
+
+@import url(../popup/popup.css);
+
+
+@import url(../fonts/Inter_Web/inter.css);
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  display: flex;
+  justify-content: center;
+}
+
+body, a, p {
+  margin: 0;
+  padding: 0;
+  font-family: 'inter', sans-serif;
+  background-color: black;
+  color: white;
+}
+
+body {
+  margin-left: 200px;
+  margin-right: 200px;
+}
+
+.button {
+  border: none;
+  padding: 0px;
+  background-color: black;
+}

@@ -1,0 +1,198 @@
+.popup {
+  display: none;
+  justify-content: center;
+  padding-top: 195px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.5);
+  /* Это затемнение, его степень можно отрегулировать */
+  width: 100vw;
+  height: 100vh;
+  z-index: 1;
+}
+
+.popup__container {
+  width: 430px;
+  height: 330px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+/* .popup__container::before {
+  display: block;
+  font-size: 24px;
+  font-weight: 900;
+  width: 330px;
+  height: 23px;
+  margin-left: 34px;
+  margin-top: 34px;
+  margin-bottom: 24px;
+  content: "Редактировать профиль";
+  color: black;
+} */
+
+.popup__container__text {
+  display: block;
+  font-size: 24px;
+  font-weight: 900;
+  width: 330px;
+  height: 23px;
+  margin-left: 34px;
+  margin-top: 34px;
+  margin-bottom: 24px;
+  color: black;
+}
+
+#Field_1,
+#Field_2 {
+  width: 358px;
+  height: 27px;
+  margin-left: 36px;
+  margin-right: 36px;
+  margin-top: 30px;
+}
+
+#submit {
+  font-size: 18px;
+  font-weight: 400;
+  width: 358px;
+  height: 50px;
+  margin-left: 36px;
+  margin-top: 48px;
+  background-color: black;
+  color: white;
+  transition: 0.7s;
+}
+
+#submit:hover {
+  opacity: 0.8;
+}
+
+#button_close {
+  position: absolute;
+  top: 155px;
+  left: 50%;
+  padding-left: 220px;
+  transition: 0.7s;
+}
+
+#button_close:hover {
+  opacity: 0.6;
+}
+
+#button_close_add {
+  position: absolute;
+  top: 155px;
+  left: 50%;
+  padding-left: 220px;
+  transition: 0.7s;
+}
+
+#button_close_add:hover {
+  opacity: 0.6;
+}
+
+/* Блок img */
+
+.popup_img {
+  display: none;
+  padding-top: 90px;
+}
+
+.popup__container_img {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+#popup_img_url {
+  width: auto;
+  height: 562px;
+}
+
+#popup_img_url_text {
+  margin-top: 10px;
+  color: white;
+  background-color: transparent;
+  font-size: 12px;
+  font-weight: 400;
+  text-align: center;
+}
+
+#button_close_img {
+  position: absolute;
+  top: 50px;
+  left: 50%;
+  padding-left: 350px;
+  transition: 0.7s;
+}
+
+#button_close_img:hover {
+  opacity: 0.6;
+}
+
+@media (max-width: 900px) {
+  .popup {
+    height: 2814px;
+    padding-top: 123px;
+  }
+
+  .popup__container {
+    width: 282px;
+    height: 322px;
+  }
+
+  .popup__container__text {
+    font-size: 18px;
+    width: 238px;
+    height: 22px;
+    margin-left: 22px;
+    margin-top: 25px;
+    margin-bottom: 45px;
+  }
+
+  #Field_1,
+  #Field_2 {
+    width: 238px;
+    margin-left: 22px;
+    margin-right: 22px;
+  }
+
+  #submit {
+    font-size: 14px;
+    width: 238px;
+    height: 46px;
+    margin-left: auto;
+    margin-top: 45px;
+  }
+
+  #button_close {
+    position: absolute;
+    top: 87px;
+    height: 20px;
+    padding-left: 120px;
+  }
+
+  #button_close_add {
+    position: absolute;
+    top: 87px;
+    height: 20px;
+    padding-left: 120px;
+  }
+
+  /* Блок img */
+
+  #popup_img_url {
+    width: 240px;
+    height: auto;
+  }
+
+  #button_close_img {
+    margin-top: 40px;
+    padding-left: 100px;
+    height: 20px;
+  }
+}

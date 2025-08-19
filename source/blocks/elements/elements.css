@@ -1,0 +1,71 @@
+.elements {
+  margin-top: 50px;
+  width: 880px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-flow: row;   /* Автоматическое размещение в ряд */
+  column-gap: 17px;
+  row-gap: 20px;
+}
+
+.element {
+  width: 282px;
+  height: 361px;
+  background-color: antiquewhite;
+  position: relative;
+  border-radius: 10px;
+}
+
+#element_new {
+  display: none;
+}
+
+.element__img {
+  width: 282px;
+  height: 282px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.element__title {
+  font-size: 24px;
+  font-weight: 900;
+  margin-top: 25px;
+  margin-left: 21px;
+  margin-right: 15px;
+  margin-bottom: 31px;
+  background-color: antiquewhite;
+  color: black;
+  width: 190px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.element__like_button {
+  position: absolute;
+  right: 20px;
+  bottom: 30px;
+}
+
+.button_like {
+  transition: 0.7s;
+}
+.button_like:hover {
+  opacity: 0.6;
+}
+.button_like:active {
+  opacity: 1;
+  background-image: url(../../Button/Like\ active.svg);
+}
+
+@media (max-width: 900px) {
+  .elements {
+    margin-top: 36px;
+    margin-left: 19px;
+    margin-right: 19px;
+    width: 282px;
+    grid-template-columns: 1fr;
+    column-gap: 0px;
+  }
+}

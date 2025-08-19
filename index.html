@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="source/blocks/index.css">
+  <title>Mesto</title>
+</head>
+
+<body>
+  <header class="header"> <!-- Блок "Хедер", header.css-->
+    <img src="source/images/Vector.svg" alt="vector" class="logo">
+    <hr class="line">
+  </header>
+  <section class="profile"> <!-- Блок "Профиль", profile.css-->
+    <img src="source/images/Avatar.svg" alt="avatar">
+    <div class="profile_info">
+      <p id="profile_info__1">Жак-Ив Кусто</p>
+      <p id="profile_info__2">Исследователь океана</p>
+      <button class="button" id="button"><img src="source/Button/Edit Button.svg" alt="edit"
+          class="edit_button"></button>
+    </div>
+    <div class="popup" id="popup"> <!-- Всплывающее окно edit. popup.css-->
+      <form id="main-form" class="popup__container" method="post">
+        <h2 class="popup__container__text">Редактировать профиль</h2>
+        <input type="text" name="Field_1" placeholder="Имя" id="Field_1" value="Жак-Ив Кусто"> <br>
+        <input type="text" name="Field_2" placeholder="Интересы" id="Field_2" value="Исследователь океана">
+        <input type="submit" name="submit" value="Сохранить" id="submit">
+        <img src="source/Button/Close Icon.svg" alt="Close_Icon" id="button_close">
+      </form>
+    </div>
+    <div class="add_button">
+      <button class="button" id="button_add"><img src="source/Button/Add Button plus.svg" alt="add_button"></button>
+    </div>
+    <div class="popup" id="popup_add"> <!-- Всплывающее окно add. popup.css-->
+      <form id="add-form" class="popup__container" method="post">
+        <h2 class="popup__container__text">Новое место</h2>
+        <input type="text" name="Field_1" placeholder="Наименование" id="Field_1"> <br>
+        <input type="text" name="Field_2" placeholder="Ссылка на картинку" id="Field_2">
+        <input type="submit" name="submit" value="Создать" id="submit">
+        <img src="source/Button/Close Icon.svg" alt="Close_Icon" id="button_close_add">
+      </form>
+    </div>
+    <div class="popup_img popup" id="popup_img">
+      <div>
+        <div class="popup__container_img">
+          <img src="https://i.pinimg.com/originals/21/fc/e8/21fce87f9b93fec74d4e73c161f3fefe.jpg" alt="img_error"
+            id="popup_img_url">
+        </div>
+        <p id="popup_img_url_text">Введите наименование</p>
+      </div>
+
+      <img src="source/Button/Close Icon.svg" alt="Close_Icon" id="button_close_img">
+    </div>
+  </section>
+  <section class="elements"> <!-- Блок "Элементы", elements.css-->
+    <div id="element_1" class="element"> <!-- Алтай-->
+      <img src="source/images/image__altai.jpg" alt="Altai" class="element__img">
+      <p class="element__title">Алтай</p>
+      <img src="source/Button/Like.svg" alt="like" class="element__like_button button_like">
+    </div>
+    <div id="element_2" class="element"> <!-- Байкал-->
+      <img src="source/images/image__baikal.jpg" alt="baikal" class="element__img">
+      <p class="element__title">Байкал</p>
+      <img src="source/Button/Like.svg" alt="like" class="element__like_button button_like">
+    </div>
+    <div id="element_3" class="element"> <!-- Чукотка-->
+      <img src="source/images/image__chukotka.jpg" alt="chukotka" class="element__img">
+      <p class="element__title">Чукотка</p>
+      <img src="source/Button/Like.svg" alt="like" class="element__like_button button_like">
+    </div>
+    <div id="element_4" class="element"> <!-- Калининград-->
+      <img src="source/images/image__kalinigrad.jpg" alt="kalinigrad" class="element__img">
+      <p class="element__title">Калининград</p>
+      <img src="source/Button/Like.svg" alt="like" class="element__like_button button_like">
+    </div>
+    <div id="element_5" class="element"> <!-- Нижний Новгород-->
+      <img src="source/images/image__nnovgorod.jpg" alt="nnovgorod" class="element__img">
+      <p class="element__title">Нижний Новгород</p>
+      <img src="source/Button/Like.svg" alt="like" class="element__like_button button_like">
+    </div>
+      <!-- <div id="element_6" class="element"> Карелия-->
+      <!-- <img src="source/images/image__karelia.jpg" alt="karelia" class="element__img">
+      <p class="element__title">Карелия</p>
+      <img src="source/Button/Like.svg" alt="like" class="element__like_button button_like">
+    </div> -->
+      <div id="element_new" class="element"> <!-- Новое место-->
+      <img id="element_new_img" src="https://i.pinimg.com/originals/21/fc/e8/21fce87f9b93fec74d4e73c161f3fefe.jpg" alt="Введите URL" class="element__img">
+      <p class="element__title" id="element__title_new">Новое место</p>
+      <img src="source/Button/Like.svg" alt="like" class="element__like_button button_like">
+    </div>
+  </section>
+  <section class="footer"> <!-- Блок "Футер", footer.css-->
+    <p class="footer">© 2025 Mesto Russia</p>
+  </section>
+  <script src="./source/popup/js.js"></script>
+
+</body>
+
+</html>

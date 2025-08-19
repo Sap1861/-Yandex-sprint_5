@@ -1,0 +1,33 @@
+.header {
+  margin-top: 45px;
+  width: 880px;
+  height: 74px;
+}
+
+.logo {
+  width: 142px;
+  height: 33px;
+}
+
+.line {
+  color: #545454;
+  margin-top: 41px;
+  opacity: 70%;
+}
+
+@media (max-width: 900px) {
+  .header {
+    margin-top: 28px;
+    width: 320px;
+    height: 56px;
+  }
+  .logo {
+    width: 103.74px;
+    height: 24.4px;
+    margin-left: 27px;
+  }
+  .line {
+    margin-top: 31.6px;
+    opacity: 70%;
+  }
+}
